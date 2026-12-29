@@ -10,6 +10,8 @@ Provided "AS-IS," "AS-CURSED," and strictly without warranty of any kind. May Go
 
 ⚠️ THIS APP IS TARGETED MAINLY AT THE MS-DOS USERS, USING IT WITHOUT MS-DOS KNOWLEDGE COULD BRICK YOUR DEVICE ⚠️ 
 
+# Compiling: Download data.7z.001 and data.7z.002, extract these in a clean environment and point any recent LLM at it. The files are stacked and GitHub has strict policies on nested folders and file numbering.
+
 For instructions on how to use DosBox Turbo, please see:
 
    ̶h̶t̶t̶p̶s̶:̶/̶/̶s̶i̶t̶e̶s̶.̶g̶o̶o̶g̶l̶e̶.̶c̶o̶m̶/̶s̶i̶t̶e̶/̶d̶o̶s̶b̶o̶x̶t̶u̶r̶b̶o̶/ Now gives a 404, don't even. Check old videos of it in action.
